@@ -9,7 +9,7 @@ Uma trilha de projetos em AWS com Terraform, sempre com README, diagrama e instr
 - ✅ [VPC com sub-redes públicas e privadas](https://github.com/coutolucasdev/aws-vpc-terraform)
 - ✅ [Servidor web em EC2 com Terraform](https://github.com/coutolucasdev/aws-ec2-webserver-terraform)
 - 🔜 Servidor em sub-rede privada com ALB e acesso por SSM
-- 🔜 Automação com Python e boto3
+- ✅ [Auditoria de recursos AWS com Python e boto3](https://github.com/coutolucasdev/aws-resource-audit-python)
 - 🔜 Monitoramento com CloudWatch
 
 ## Tecnologias
